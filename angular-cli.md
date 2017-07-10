@@ -13,6 +13,13 @@ ng serve
 ng serve --host 0.0.0.0 --port 4201
 ```
 
+3. dodawanie komponentów/ routingów
+
+$ ng g component home 
+
+$ ng g module home 
+
+$ ng g m lazy --routing
 
 https://github.com/angular/angular-cli
 
