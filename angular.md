@@ -14,3 +14,15 @@ ng serve
 ```
 npm install --save boostrapxxxx
 ```
+
+- powiązanie z wartościami elementów (domyślne) oraz powiązanie z atrybutami elementów DOM
+
+```
+<input type="text" [attr.id]="test" [value]="person.name"
+```
+
+
+
+
+
+
