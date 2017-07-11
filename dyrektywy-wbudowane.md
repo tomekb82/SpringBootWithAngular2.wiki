@@ -53,3 +53,8 @@ mozna to zrobic na zwyklym divie uzywajac *ngIf odpindajacego go od drzewa DOM i
 ```
 [hidden] ="selected!=null"
 ```
+
+- nie ma potrzeby zapisywania obiektow w kodzie js
+
+- ukrywanie moze spowolnic powaznie aplikacje, zalecane jest usuwanie elementow ngIf
+i zapamietywanie danych w js
