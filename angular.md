@@ -21,8 +21,15 @@ npm install --save boostrapxxxx
 <input type="text" [attr.id]="test" [value]="person.name"
 ```
 
+- podpinanie zdarzeń
 
+```
+[checked]="person.value" (keyup)="person.valu=$event.target.checked"
+```
 
+- modyfikacja stylów CSS
 
-
+```
+[style.background] = "red";
+```
 
