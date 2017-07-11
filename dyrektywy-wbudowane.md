@@ -57,3 +57,16 @@ mozna to zrobic na zwyklym divie uzywajac *ngIf odpindajacego go od drzewa DOM i
 
 - ukrywanie moze spowolnic powaznie aplikacje, zalecane jest usuwanie elementow ngIf
 i zapamietywanie danych w js
+
+# ngSwitch
+
+- bardziej skompilikowana logika niz przy ngIf
+
+```
+<div [ngSwitch]="selected">
+
+<div *ngSwitchCase="value">
+...
+<div *ngSwitchDefault>
+...
+```
