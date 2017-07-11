@@ -43,8 +43,6 @@ mozna to zrobic na zwyklym divie uzywajac *ngIf odpindajacego go od drzewa DOM i
 ```
 <div *ngIf="selected!=null"
 ```
-```
-```
 
 # hidden
 
