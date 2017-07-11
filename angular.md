@@ -33,3 +33,10 @@ npm install --save boostrapxxxx
 [style.background] = "person.color";
 ```
 
+- mozna wygodnie zmieniac style, np. 
+
+```
+rozmiar=130;
+
+.. [style.fontSize.%] = rozmiar; //mozna podac liczbe, jednostke mozna podac w atrybucie
+```
