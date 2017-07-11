@@ -14,8 +14,34 @@
 [ngStyle] = "{background:person.color, fontSize:'24px'}"
 ```
 
-# wiązanie dwukierunkowe
+# wiązanie dwukierunkowe 
+
+- wymaga FormsModule
 
 ```
 [ngModel]= "person.name" (ngModelChange) = "person.name=$event"
+```
+
+lub krócej
+
+```
+[(ngModel)]= "person.name"
+```
+
+# ngIf
+
+- pozwala ukrywać i pokazywać elementy na stronie
+
+
+```
+<template [ngIf] = "selected!=null">
+....
+</template>
+
+mozna to zrobic na zwyklym divie uzywajac *ngIf odpindajacego go od drzewa DOM i przeksztalcajacego go w szablon
+
+```
+<div *ngIf="selected!=null"
+```
+```
 ```
