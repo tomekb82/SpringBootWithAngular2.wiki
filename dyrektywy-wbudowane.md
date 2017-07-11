@@ -45,3 +45,11 @@ mozna to zrobic na zwyklym divie uzywajac *ngIf odpindajacego go od drzewa DOM i
 ```
 ```
 ```
+
+# hidden
+
+- w odroznieniu od ngIf nie usuwa elementu z drzewa DOM, tylko go ukrywa
+
+```
+[hidden] ="selected!=null"
+```
