@@ -30,6 +30,6 @@ npm install --save boostrapxxxx
 - modyfikacja stylów CSS
 
 ```
-[style.background] = "red";
+[style.background] = "person.color";
 ```
 
