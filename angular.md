@@ -40,3 +40,11 @@ rozmiar=130;
 
 .. [style.fontSize.%] = rozmiar; //mozna podac liczbe, jednostke mozna podac w atrybucie
 ```
+
+- dynamiczne ustawianie klasy css
+
+```
+[class.moja-klasa] = "selected==person"
+```
+
+
