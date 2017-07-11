@@ -37,6 +37,7 @@ lub krócej
 <template [ngIf] = "selected!=null">
 ....
 </template>
+```
 
 mozna to zrobic na zwyklym divie uzywajac *ngIf odpindajacego go od drzewa DOM i przeksztalcajacego go w szablon
 
