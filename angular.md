@@ -8,3 +8,9 @@ npm install
 
 ng serve
 ```
+
+- instalacja bootstrapa
+
+```
+npm install --save boostrapxxxx
+```
