@@ -70,3 +70,16 @@ i zapamietywanie danych w js
 <div *ngSwitchDefault>
 ...
 ```
+
+# ngFor
+
+- wyswietlanie listy elementow
+
+ecma6:
+```
+for(let i in lista)
+```
+
+```
+<tr *ngFor="person of persons" >
+```
