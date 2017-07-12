@@ -1,1 +1,9 @@
-d
+- wydzielamy kod HTML do osobnych komponentów aby uporządkowac kod
+
+- mozna uzywac dowolnych selektorow na utworzonych komponentach
+
+- izolowanie stylów CSS - określa jak maja być przekazywane/izolowane style CSS miedzy komponentami
+
+```
+encapsulation: ViewEncapsulation.None/Emulated/Native
+```
