@@ -34,3 +34,7 @@ title = ''
 ```
 <component [title]="wartosc" ></component>
 ```
+
+## nasłuchiwanie zdarzeń w komponentach
+
+
