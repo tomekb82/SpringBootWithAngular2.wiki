@@ -13,3 +13,10 @@ encapsulation: ViewEncapsulation.None/Emulated/Native
 ```
 
 ## przekazywanie danych z /do innych komponentów
+
+```
+inputs: [
+'title'
+'content'
+],
+````
