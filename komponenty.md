@@ -37,7 +37,7 @@ title = ''
 
 ## nasłuchiwanie zdarzeń w komponentach - odbieranie zdarzeń i informacji z komponentu
 
-- @Output
+- @Output - przekazywanie zdarzeń do góry, do innych komponentów
 
 
 ```
