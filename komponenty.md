@@ -12,7 +12,7 @@
 encapsulation: ViewEncapsulation.None/Emulated/Native
 ```
 
-## przekazywanie danych z /do innych komponentów
+## przekazywanie danych do innych komponentów
 
 ```
 inputs: [
@@ -35,6 +35,19 @@ title = ''
 <component [title]="wartosc" ></component>
 ```
 
-## nasłuchiwanie zdarzeń w komponentach
+## nasłuchiwanie zdarzeń w komponentach - odbieranie zdarzeń i informacji z komponentu
 
+- @Output
+
+
+```
+import {..., Output, EventEmitter} from '@angular2/core';
+
+@Ouput("selected")
+onSelected = new EventEmitter();
+
+select(person){
+  this.onSelected.emit(person);
+}
+```
 
