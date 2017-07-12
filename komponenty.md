@@ -51,3 +51,19 @@ select(person){
 }
 ```
 
+
+
+## dodawanie treści w naszych komponentach (projekcja)
+
+```
+<component ... >
+
+  <p> dddd </p>
+</component>
+```
+
+- w komponencie określamy gdzie ma coś dodać 
+
+```
+<ng-content></ng-content>
+```
