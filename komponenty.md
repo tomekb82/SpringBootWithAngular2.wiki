@@ -25,8 +25,12 @@ inputs: [
 lub bardziej elegancko - przy uzyciu dekoratora @Input
 
 ```
-imporr {...,Input} from '@angular/core';
+import {...,Input} from '@angular/core';
 
 @Input 
 title = ''
+```
+
+```
+<component [title]="wartosc" ></component>
 ```
