@@ -20,3 +20,13 @@ inputs: [
 'content'
 ],
 ````
+
+
+lub bardziej elegancko - przy uzyciu dekoratora @Input
+
+```
+imporr {...,Input} from '@angular/core';
+
+@Input 
+title = ''
+```
