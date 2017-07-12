@@ -9,13 +9,17 @@ ng g s usluga
 
 - z dekoratorem @Injectable()
 
-- wstrzykiwanie usług do komponentów (DI)
+- wstrzykiwanie usług do komponentów (DI): zalecane wstrzykiwanie bez @Inject oraz inicjalizacja w ngOnInit()
 
 ```
 constructor(private mojService :MojService){
 
-  this.pole = this.mojService.getPole();
 }
+
+ngOnInit(){
+   this.pole = this.mojService.getPole();
+}
+
 ```
 
 - dodanie dostawcy (wymagane) w komponencie
