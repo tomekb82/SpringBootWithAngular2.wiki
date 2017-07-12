@@ -76,3 +76,5 @@ select(person){
 ```
 Object.assign({}, person)
 ```
+
+- w przypadku tworzenia i edycji elementów na formularzu należy korzystać/pracować na kopii obiektu
