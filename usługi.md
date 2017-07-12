@@ -1,5 +1,5 @@
 
-- uslugi przechowuja logike biznesowa aplikacji, komponenty tylko zarzadzanie zdarzeniami
+- uslugi przechowuja dane, logike biznesowa aplikacji, komponenty tylko zarzadzanie zdarzeniami
 
 - generowanie uslugi
 
@@ -9,7 +9,7 @@ ng g s usluga
 
 - z dekoratorem @Injectable()
 
-- wstrzykiwanie usług do komponentów
+- wstrzykiwanie usług do komponentów (DI)
 
 ```
 constructor(private mojService :MojService){
