@@ -16,11 +16,17 @@ ng serve --host 0.0.0.0 --port 4201
 3. dodawanie komponentów/ routingów
 
 ```
-$ ng g component home 
+$ ng g chome 
 ```
-lub 
+lub długa forma
 ```
 $ ng generate component home
+```
+
+- obiekt płaski
+
+```
+$ng g c --flat component
 ```
 
 ```
