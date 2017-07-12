@@ -59,3 +59,10 @@ constructor(@Inject('Nazwa') dane){
   this.dane = dane;
 }
 ```
+
+## fabryka pozwala modyfikowac dane
+
+{provide: 'Nazwa', userFactory : () => {
+  
+   return dane;
+}}
