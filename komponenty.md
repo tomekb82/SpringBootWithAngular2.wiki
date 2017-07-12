@@ -62,7 +62,7 @@ select(person){
 </component>
 ```
 
-- w komponencie określamy gdzie ma coś dodać 
+- w komponencie określamy gdzie ma coś dodać , zagnieżdżamy komponenty w innych
 
 ```
 <ng-content></ng-content>
