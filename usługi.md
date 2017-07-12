@@ -1,7 +1,7 @@
 
 - uslugi przechowuja dane, logike biznesowa aplikacji, komponenty tylko renderowanie widoku i zarzadzanie zdarzeniami
 
-- generowanie uslugi
+## generowanie uslugi
 
 ```
 ng g s usluga
@@ -9,7 +9,7 @@ ng g s usluga
 
 - z dekoratorem @Injectable()
 
-- wstrzykiwanie usług do komponentów (DI): zalecane wstrzykiwanie bez @Inject oraz inicjalizacja w ngOnInit()
+## wstrzykiwanie usług do komponentów (DI): zalecane wstrzykiwanie bez @Inject oraz inicjalizacja w ngOnInit()
 
 ```
 constructor(private mojService :MojService){
@@ -22,10 +22,40 @@ ngOnInit(){
 
 ```
 
-- dodanie dostawcy (wymagane) w komponencie
+## dodanie dostawcy (wymagane) w komponencie
 
 ```
 providers:[
  {provide:MojService, useClass:MojService}
 ]
+```
+
+
+## wstrzykiwanie danych z pliku
+
+tworzymy plik ts:
+
+```
+exports dane = [];
+```
+
+
+w glownym module
+
+```
+import dane from "./nazwa_pliku";
+
+...
+
+providers:[
+ {provide: "Nazwa", useValue: dane}
+]
+```
+
+w serwisie - musimy wstrzykiwac przez @Inject bo brak typu dla pliku (a nie klasy)
+
+```
+constructor(@Inject('Nazwa') dane){
+  this.dane = dane;
+}
 ```
