@@ -1,0 +1,1 @@
+- zawiera powiązane komponenty ściśle ze sobą współpracujących i powiązanych
