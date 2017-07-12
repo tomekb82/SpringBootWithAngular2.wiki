@@ -67,3 +67,12 @@ select(person){
 ```
 <ng-content></ng-content>
 ```
+
+
+## kopiowanie obiektów
+
+- w przypadku błędów z referencjami obiektów
+
+```
+Object.assign({}, person)
+```
