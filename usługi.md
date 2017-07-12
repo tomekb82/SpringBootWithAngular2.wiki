@@ -1,5 +1,5 @@
 
-- uslugi przechowuja dane, logike biznesowa aplikacji, komponenty tylko zarzadzanie zdarzeniami
+- uslugi przechowuja dane, logike biznesowa aplikacji, komponenty tylko renderowanie widoku i zarzadzanie zdarzeniami
 
 - generowanie uslugi
 
