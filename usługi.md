@@ -71,3 +71,14 @@ constructor(@Inject('Nazwa') dane){
   
    return dane;
 }}
+
+
+## izolowanie usług (dla różnych komponentów)
+
+- definiujemy providery w konkrentych komponentach, a nie na poziomie modułu
+
+- można tworzyć poziomy izolowanych usług
+
+- jezeli wykorzystujesz kilka komponentów i chcesz aby nie wspóldzielily danych, mialy swoj osobny serwis,
+to dodaj providers w swoim komponencie
+
