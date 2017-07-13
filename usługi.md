@@ -1,6 +1,11 @@
 
 - uslugi przechowuja dane, logike biznesowa aplikacji, komponenty tylko renderowanie widoku i zarzadzanie zdarzeniami
 
+- domyślnie są to singletony ,są współdzielone przez komponenty
+
+- usługi są tworzone dopiero gdy są potrzebne (gdy załaduje się na stronie dany komponent, który ją wykorzystuje)
+
+
 ## generowanie uslugi
 
 ```
