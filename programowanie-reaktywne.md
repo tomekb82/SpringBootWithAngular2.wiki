@@ -4,6 +4,8 @@
 
 - dane z jednego komponentu (np. z formularza) mogą zostać przekazane do innego komponentu/komponentów, który tego potrzebuje/ą
 
+ - komponenty nie muszą pytać o dane
+
 ## Subject
 
 - obiekt jest obserwwalny jak rowniez pozwala publikowac jakies wartosci
