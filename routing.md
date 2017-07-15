@@ -19,3 +19,8 @@ imports:[
 ] 
 ```
 
+- dyrektywa pod którą podstawiamy routing
+
+```
+<router-outlet> </router-outlet>
+```
