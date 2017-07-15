@@ -6,6 +6,12 @@
 
  - komponenty nie muszą pytać o dane
 
+- strumienie są bezstanowe, nie przechowuja stanu
+mozemy przechowac stan w zmiennej o dolaczyc watosc do strumienia jako domyslna (startsWith)
+
+
+- www: reactivex.io
+
 ## Subject
 
 - obiekt jest obserwwalny jak rowniez pozwala publikowac jakies wartosci
@@ -15,4 +21,35 @@
 ```
 subject = new Subject()
 Observable.from(this.subject);
+```
+
+
+## wazniejsze operatory
+
+- filter
+
+- map
+
+## pipes
+
+-  strumien mozna renderowac bezposrednio na widoku (nie trzeba sie subskrybowac)
+
+```
+strumien | async
+```
+
+## reaktywne formularze
+
+```
+import {ReactiveFormsModule} from '@angular/forms'
+``` 
+
+```
+<form [formGroup]="searchForm" ...>
+   <input type="text" formControlName="query"
+
+```
+
+```
+searchForm
 ```
