@@ -4,3 +4,13 @@
 
 - dane z jednego komponentu (np. z formularza) mogą zostać przekazane do innego komponentu/komponentów, który tego potrzebuje/ą
 
+## Subject
+
+- obiekt jest obserwwalny jak rowniez pozwala publikowac jakies wartosci
+
+- jezeli chcemy zmienic strumien na tylko do odczytu (Observable):
+
+```
+subject = new Subject()
+Observable.from(this.subject);
+```
