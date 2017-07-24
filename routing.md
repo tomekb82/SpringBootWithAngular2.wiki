@@ -24,7 +24,7 @@ imports:[
 ```
 <router-outlet> </router-outlet>
 ```
-- przekierowania
+### przekierowania
 
 ```
 {path:'', redirectTo:'sciezka1', pathMatch:'full'},
@@ -32,3 +32,17 @@ imports:[
 
 {path:'**', redirectTo:'sciezka1', pathMatch:'full'}, // dopasuj wszystko do sciezka1, gdy ktos pomyli adres (blad 404)
 ```
+
+
+### routing modułów
+
+- dobrze jest wydzielic plik routingu do oddzielnego pliku
+
+- podroutingi definiujemy jako forChild() - przenosimy do osobnych plików
+
+```
+RouterModule.forChild(routesConfig)
+
+```
+
+- angular łączy routingi z poszczególnych modułów, wystarczy tylko w module dodac zależnosc do podroutingu
