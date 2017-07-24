@@ -50,10 +50,17 @@ RouterModule.forChild(routesConfig)
 
 ### history API
 
-- router-link zamiast href
+- routerLink zamiast href
 
 ```
-router-link = ""
+routerLink = ""
 ```
 
 dzięki temu nie ma przeladowania strony po zmianie linku, teraz to nie jest zwykly link
+
+- ustawianie aktywnej klasy dla aktywnego linku menu
+
+```
+routerLinkActive="nazwaKlasy"
+```
+
