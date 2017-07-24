@@ -64,3 +64,20 @@ dzięki temu nie ma przeladowania strony po zmianie linku, teraz to nie jest zwy
 routerLinkActive="nazwaKlasy"
 ```
 
+### parametryzowane ścieżki
+
+```
+{path:'sciezka1/:id', component: Komponent1},
+```
+
+```
+import {AtivatedRoute}  from '@angular/router'
+
+...
+constructor(private activeRoute: ActivatedRoute){
+}
+
+ngOnInit(){
+let id = this.activeRoute.snapshot.params['id'];
+}
+```
