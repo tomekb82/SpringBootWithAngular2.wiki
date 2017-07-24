@@ -46,3 +46,14 @@ RouterModule.forChild(routesConfig)
 ```
 
 - angular łączy routingi z poszczególnych modułów, wystarczy tylko w module dodac zależnosc do podroutingu
+
+
+### history API
+
+- router-link zamiast href
+
+```
+router-link = ""
+```
+
+dzięki temu nie ma przeladowania strony po zmianie linku, teraz to nie jest zwykly link
