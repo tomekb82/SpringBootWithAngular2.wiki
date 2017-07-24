@@ -81,3 +81,11 @@ ngOnInit(){
 let id = this.activeRoute.snapshot.params['id'];
 }
 ```
+
+- dyrektywa routerLink pozwala dynamicznie tworzyć adresy (np.sklejac kilka urli i dodawac dynamicznie parametry)
+
+```
+[routerLink]="['/sciezka1', 'poDsciezka', zmienna.id]"
+```
+ w modułach nie trzeba podawac całej sciezki, wystarczy dokleic brakujacy fragment
+
