@@ -122,3 +122,9 @@ this.activeRoute.params.subscribe(parasms => {
   let id = parseInt(params['id']);
 
 });
+
+### routing programowy
+
+```
+this.router.navigate(['playlist', zmienna.id, 'edit'])
+```
