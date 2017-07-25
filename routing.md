@@ -89,3 +89,24 @@ let id = this.activeRoute.snapshot.params['id'];
 ```
  w modułach nie trzeba podawac całej sciezki, wystarczy dokleic brakujacy fragment
 
+
+
+### zagnieżdzony routing
+
+- jeżeli na stronie potrzebujmey umieszczac inne podkomponenty i ładować je na podstawie idywidualnego podroutingu
+
+```
+{path: 'sciezka1', component: Komponent2,
+
+  children : [
+     {path: '', component: Komponent2} 
+     {path: ':id', component: Komponent2}
+  ]
+  
+  }
+}
+```
+
+- <router-outlet> zagnieżdzamy w głownym komponencie
+
+<router-outlet></router-outlet>
