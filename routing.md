@@ -110,3 +110,15 @@ let id = this.activeRoute.snapshot.params['id'];
 - <router-outlet> zagnieżdzamy w głownym komponencie
 
 <router-outlet></router-outlet>
+
+
+### reaktywny routing
+
+
+- reaguje na nasze zmiany w aplikacji, bez potrzeby usuwania komponentów
+
+this.activeRoute.params.subscribe(parasms => {
+
+  let id = parseInt(params['id']);
+
+});
