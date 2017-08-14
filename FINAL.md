@@ -31,3 +31,13 @@ getObjectsStream(){
   return this.objectsStream$.startWith(this.objects); //zaladuj domyslnymi wartosciami na poczatek 
 }
 ```
+
+- dobrze jest używać interfejsów i silnego typowania
+
+export interface MojObiekt{
+   nazwa: string,
+   wiek: number,
+   ulubiony: boolean
+}
+
+obiectStream$ = new Subject<MojObiekt[]>(); // definiujemy jaki dokladnie typ przychodzi z serwera
