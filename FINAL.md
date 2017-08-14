@@ -53,4 +53,5 @@ obiectStream$ = new Subject<MojObiekt[]>(); // definiujemy jaki dokladnie typ pr
 ng build --prod
 
 
+json-server --static ./dist ./server_data.json
 ```
