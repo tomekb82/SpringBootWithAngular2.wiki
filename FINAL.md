@@ -43,3 +43,14 @@ export interface MojObiekt{
 
 obiectStream$ = new Subject<MojObiekt[]>(); // definiujemy jaki dokladnie typ przychodzi z serwera
 ```
+
+
+- uslugi wpółdzielone przez rozne komponenty
+
+- deployment produkcyjny
+
+```
+ng build --prod
+
+
+```
