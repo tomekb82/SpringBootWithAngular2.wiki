@@ -34,6 +34,7 @@ getObjectsStream(){
 
 - dobrze jest używać interfejsów i silnego typowania
 
+```
 export interface MojObiekt{
    nazwa: string,
    wiek: number,
@@ -41,3 +42,4 @@ export interface MojObiekt{
 }
 
 obiectStream$ = new Subject<MojObiekt[]>(); // definiujemy jaki dokladnie typ przychodzi z serwera
+```
