@@ -25,6 +25,9 @@ getObjects(){
 objectsStream$ = new Subjects()'
 
 getObjectsStream(){
+  if(!this.objects.length){
+    getObjects();// pobierz jesli nic nie mamy
+  }
   return this.objectsStream$.startWith(this.objects); //zaladuj domyslnymi wartosciami na poczatek 
 }
 ```
